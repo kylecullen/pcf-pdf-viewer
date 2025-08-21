@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Riivo.Controls" constructor="PdfViewer" version="1.0.0"
+           display-name-key="PDF Viewer" description-key="Native PDF via iframe" control-type="standard">
+    <property name="pdfUrl" display-name-key="PDF URL"
+              description-key="Direct https or data: URL to a PDF"
+              of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="pdfBase64" display-name-key="PDF (base64)"
+              description-key="Base64-encoded PDF (raw or data:)"
+              of-type="SingleLine.Text" usage="input" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="styles.css" order="1" />
+    </resources>
+  </control>
+</manifest>

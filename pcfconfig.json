@@ -1,0 +1,8 @@
+{
+  "nodeModulesFolderPath": "./node_modules",
+  "typescriptCompilerOptionsPath": "./tsconfig.json",
+  "build": {
+    "mode": "development",
+    "outDir": "out/controls"
+  }
+}
